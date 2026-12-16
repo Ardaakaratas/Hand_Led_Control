@@ -3,6 +3,10 @@
 
 Control 5 LEDs on an Arduino Uno in real time using hand gestures captured from your webcam. Built with **Python 3.11**, **OpenCV**, **MediaPipe HandLandmarker**, and **PySerial**.
 
+## Demo
+
+https://github.com/user-attachments/assets/58b37fa7-c058-4244-a449-7258758681cf
+
 ## Features
 
 - Real-time hand landmark tracking and raised finger counting (`0`–`5`) for both left and right hands.
